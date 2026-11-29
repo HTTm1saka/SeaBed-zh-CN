@@ -1,6 +1,6 @@
 # SeaBed 简体中文补丁
 
-适用于使用 XP3 资源包的 Windows 版 SeaBed（RJ170840）。
+适用于使用 XP3 资源包的 DLsite 版 SeaBed（RJ170840）。
 
 将 `patch2.xp3` 放入 `seabed.exe` 所在的目录，与 `data.xp3` 和 `patch.xp3` 同级，然后启动游戏。需要恢复原版时，关闭游戏并移走本补丁文件。如果游戏目录里已有同名补丁，请先备份。
 
